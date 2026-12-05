@@ -19,7 +19,7 @@ I'm a Ph.D. candidate in **Information and Communication Engineering** at **Shan
 
 ## 📚 Publications (Selected First-Author)
 - **AAAI 2027** — *From Hesitation to Decision: Guiding Robotic Actions through Introspective Attention Dynamics* - See you at Montreal~
-  Code is availabe at https://github.com/Victor287-gif/IAG ～
+  Code is availabe at https://github.com/Victor287-gif/IAG
 - **IOTJ 2026** — *UniKA: A Universal Divide-and-Conquer Knowledge Amalgamation Framework for Resource-Constrained IoT Edge Devices*
 - **AAAI 2026** — *Visual Bridge: Universal Visual Perception Representations Generating* - I love Song Fa Bak Kut Teh.
 - **ICCV 2025** — *Knowledge Transfer from Interaction Learning* — Aloha!!
