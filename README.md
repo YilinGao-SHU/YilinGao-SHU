@@ -18,6 +18,7 @@ I'm a Ph.D. candidate in **Information and Communication Engineering** at **Shan
 ---
 
 ## 📚 Publications (Selected First-Author)
+- **ICLR 2027** — *Multimodal Continuous Reasoning via Asymmetric Mutual Variational Learning* - The first in a series of interesting projects—stay tuned!
 - **AAAI 2027** — *From Hesitation to Decision: Guiding Robotic Actions through Introspective Attention Dynamics* - See you at Montreal~
   Code is availabe at https://github.com/Victor287-gif/IAG
 - **IOTJ 2026** — *UniKA: A Universal Divide-and-Conquer Knowledge Amalgamation Framework for Resource-Constrained IoT Edge Devices*
