@@ -2,7 +2,7 @@
 
 I'm a Ph.D. candidate in **Information and Communication Engineering** at **Shanghai University**, advised by Prof. Shugong Xu. My research focuses on **Knowledge Transfer**, **Visual Foundation Model**, **MultiModal Agents** and **Embody AI**.
 
-🔭 Currently interning at **Tencent** (June 2026 – Present, Tencent Project Up), working on **Compression** for multimodal agent.
+🔭 Currently interning at **Tencent** (June 2026 – Present), working on **Compression** for multimodal agent.
 
 ---
 
@@ -32,9 +32,6 @@ I'm a Ph.D. candidate in **Information and Communication Engineering** at **Shan
 - **IEEE T-ITS 2023** — *GroupPlate: Toward Multi-Category License Plate Recognition*
 
 🔗 [Google Scholar Profile](https://scholar.google.com/citations?user=Rqn8T4wAAAAJ)  
-📱 Scan to view my publications:
-
-![Google Scholar QR Code](./google-scholar-qr.png)
 
 ---
 ## 💼 Experience
