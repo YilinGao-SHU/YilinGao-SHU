@@ -20,10 +20,12 @@ I'm a Ph.D. candidate in **Information and Communication Engineering** at **Shan
 ## 📚 Publications (Selected First-Author)
 - **ICLR 2027** — *Multimodal Continuous Reasoning via Asymmetric Mutual Variational Learning* - The first in a series of interesting projects—stay tuned!
 - **AAAI 2027** — *From Hesitation to Decision: Guiding Robotic Actions through Introspective Attention Dynamics* - See you at Montreal~
+
   Code is available at https://github.com/Victor287-gif/IAG
 - **IOTJ 2026** — *UniKA: A Universal Divide-and-Conquer Knowledge Amalgamation Framework for Resource-Constrained IoT Edge Devices*
 - **AAAI 2026** — *Visual Bridge: Universal Visual Perception Representations Generating* - I love Song Fa Bak Kut Teh.
 - **ICCV 2025** — *Knowledge Transfer from Interaction Learning* — Aloha!!
+
   Code&Ckpts is available at https://github.com/YilinGao-SHU/LFI
 - **IEEE T-ITS 2024** — *Uni-EPM: A Unified Extensible Perception Model without Labeling Everything*  
 - **IEEE T-ITS 2024** — *Toward Unified End-to-End License Plate Detection and Recognition...*  
