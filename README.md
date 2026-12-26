@@ -24,9 +24,11 @@ I'm a Ph.D. candidate in **Information and Communication Engineering** at **Shan
   Code is available at https://github.com/Victor287-gif/IAG
 - **IOTJ 2026** — *UniKA: A Universal Divide-and-Conquer Knowledge Amalgamation Framework for Resource-Constrained IoT Edge Devices*
 - **AAAI 2026** — *Visual Bridge: Universal Visual Perception Representations Generating* - I love Song Fa Bak Kut Teh.
+
+  Code is available at https://github.com/YilinGao-SHU/Visual_Bridge
 - **ICCV 2025** — *Knowledge Transfer from Interaction Learning* — Aloha!!
 
-  Code&Ckpts is available at https://github.com/YilinGao-SHU/LFI
+  Code is available at https://github.com/YilinGao-SHU/LFI
 - **IEEE T-ITS 2024** — *Uni-EPM: A Unified Extensible Perception Model without Labeling Everything*  
 - **IEEE T-ITS 2024** — *Toward Unified End-to-End License Plate Detection and Recognition...*  
 - **IEEE T-ITS 2023** — *GroupPlate: Toward Multi-Category License Plate Recognition*
