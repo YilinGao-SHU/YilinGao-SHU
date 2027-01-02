@@ -29,7 +29,9 @@ I'm a Ph.D. candidate in **Information and Communication Engineering** at **Shan
 - **ICCV 2025** — *Knowledge Transfer from Interaction Learning* — Aloha!!
 
   Code is available at https://github.com/YilinGao-SHU/LFI
-- **IEEE T-ITS 2024** — *Uni-EPM: A Unified Extensible Perception Model without Labeling Everything*  
+- **IEEE T-ITS 2024** — *Uni-EPM: A Unified Extensible Perception Model without Labeling Everything*
+
+  Code is available at https://github.com/YilinGao-SHU/Uni-EPM
 - **IEEE T-ITS 2024** — *Toward Unified End-to-End License Plate Detection and Recognition...*  
 - **IEEE T-ITS 2023** — *GroupPlate: Toward Multi-Category License Plate Recognition*
 
